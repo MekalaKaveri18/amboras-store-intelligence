@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=DM+Mono:wght@400;500&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  color-scheme: dark;
+  --bg:          #0a0a0f;
+  --surface:     #13131a;
+  --surface-2:   #1c1c27;
+  --border:      rgba(255,255,255,0.07);
+  --border-2:    rgba(255,255,255,0.12);
+  --text:        #f0f0f5;
+  --text-muted:  #7c7c96;
+  --text-dim:    #4a4a60;
+  --accent:      #6c63ff;
+  --accent-glow: rgba(108,99,255,0.25);
+  --green:       #10b981;
+  --green-dim:   rgba(16,185,129,0.15);
+  --amber:       #f59e0b;
+  --amber-dim:   rgba(245,158,11,0.15);
+  --red:         #ef4444;
+  --red-dim:     rgba(239,68,68,0.15);
+  --purple:      #8b5cf6;
+  --radius:      12px;
+  --radius-sm:   8px;
+  --shadow:      0 4px 24px rgba(0,0,0,0.4);
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+  --bg:          #f5f7fb;
+  --surface:     #ffffff;
+  --surface-2:   #eef2ff;
+  --border:      rgba(15,23,42,0.08);
+  --border-2:    rgba(15,23,42,0.16);
+  --text:        #111827;
+  --text-muted:  #52607a;
+  --text-dim:    #7c89a5;
+  --accent:      #5b5ce2;
+  --accent-glow: rgba(91,92,226,0.16);
+  --green:       #059669;
+  --green-dim:   rgba(5,150,105,0.12);
+  --amber:       #d97706;
+  --amber-dim:   rgba(217,119,6,0.12);
+  --red:         #dc2626;
+  --red-dim:     rgba(220,38,38,0.12);
+  --purple:      #7c3aed;
+  --shadow:      0 10px 40px rgba(15,23,42,0.08);
+}
+
+html, body { height: 100%; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.5;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border-2); border-radius: 99px; }
+
+/* Utility */
+.mono { font-family: 'DM Mono', monospace; }

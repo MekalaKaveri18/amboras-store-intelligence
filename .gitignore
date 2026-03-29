@@ -1,0 +1,12 @@
+backend/node_modules/
+backend/dist/
+backend/.env
+backend/test-conn*.js
+
+frontend/node_modules/
+frontend/.next/
+frontend/.env.local
+frontend/tmp-fork-test.js
+
+.DS_Store
+*.log

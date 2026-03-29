@@ -1,0 +1,26 @@
+.tooltip {
+  background: var(--surface-2);
+  border: 1px solid var(--border-2);
+  border-radius: var(--radius-sm);
+  padding: 10px 14px;
+  box-shadow: var(--shadow);
+}
+
+.tooltipDate {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+}
+
+.tooltipRevenue {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--accent);
+  font-family: 'DM Mono', monospace;
+}
+
+.tooltipOrders {
+  font-size: 11px;
+  color: var(--green);
+  margin-top: 2px;
+}

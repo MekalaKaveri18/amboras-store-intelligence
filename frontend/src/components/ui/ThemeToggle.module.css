@@ -1,0 +1,42 @@
+.toggle {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 50;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: color-mix(in srgb, var(--surface) 88%, transparent);
+  color: var(--text);
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  backdrop-filter: blur(10px);
+  transition: transform 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.toggle:hover {
+  transform: translateY(-1px);
+  border-color: var(--accent);
+}
+
+.toggleLabel {
+  white-space: nowrap;
+}
+
+@media (max-width: 700px) {
+  .toggle {
+    top: 14px;
+    right: 14px;
+    padding: 9px 12px;
+  }
+
+  .toggleLabel {
+    display: none;
+  }
+}

@@ -1,0 +1,50 @@
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: border-color 0.2s;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.icon { font-size: 20px; }
+
+.label {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.value {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -1px;
+  font-family: 'DM Mono', monospace;
+}
+
+.sub {
+  font-size: 11px;
+  color: var(--text-dim);
+  margin-top: 2px;
+}
+
+/* Accent variants */
+.green  { border-left: 3px solid var(--green); }
+.purple { border-left: 3px solid var(--purple); }
+.accent { border-left: 3px solid var(--accent); }
+.amber  { border-left: 3px solid var(--amber); }
+
+.green .value  { color: var(--green); }
+.purple .value { color: var(--purple); }
+.accent .value { color: var(--accent); }
+.amber .value  { color: var(--amber); }
